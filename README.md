@@ -36,6 +36,8 @@ AI Consultant and Data Scientist from **Bogotá, Colombia**, with a strong mathe
 ![COLFUTURO](https://img.shields.io/badge/COLFUTURO-Scholar_2026-e94560?style=flat-square)
 
 🎓 **Certifications**&nbsp;&nbsp;
+![AI-300](https://img.shields.io/badge/Microsoft-MLOps_Engineer_Associate_AI--300-0078D4?style=flat-square)
+![AI-103](https://img.shields.io/badge/Microsoft-Azure_AI_Apps_%26_Agents_Developer_AI--103-0078D4?style=flat-square)
 ![AI-900](https://img.shields.io/badge/Microsoft-Azure_AI--900-0078D4?style=flat-square)
 ![IELTS](https://img.shields.io/badge/IELTS-Academic_C1-E31837?style=flat-square)
 
